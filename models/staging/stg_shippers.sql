@@ -4,4 +4,4 @@ select
     city,
     state_province,
     country_region
-from {{ source('raw', 'shipper') }}
+from {{ source('raw', 'shippers') }}

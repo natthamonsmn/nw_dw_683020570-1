@@ -1,7 +1,7 @@
 -- ไฟล์ต้นทางมีแถวซ้ำกันทั้งแถว 1 แถว (30 แถว แต่มีลูกค้าจริง 29 ราย)
 -- select distinct ตัดแถวที่เหมือนกันทุกคอลัมน์ให้เหลือแถวเดียว
 
-select
+select distinct
     id          as customer_id,
     company,
     last_name,
@@ -10,7 +10,7 @@ select
     job_title,
     business_phone,
     home_phone,
-    moblie_phone,
+    mobile_phone,
     fax_number,
     address,
     city,
