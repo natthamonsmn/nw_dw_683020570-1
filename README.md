@@ -7,7 +7,7 @@
 # Run these every time for CODESPACE
 python -m venv .venv # create python env.
 source .venv/bin/activate # activate python env
-pip install -r requirements.txt 
+pip install -r requirements.txt # install libary
 python scripts/data_extract.py # Run for create duckdb
 
 print('Hello World')
