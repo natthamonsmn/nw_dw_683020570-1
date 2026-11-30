@@ -4,8 +4,12 @@
 - Create python env. with the name : .venv
 `python -m venv .venv`
 ```python
-python -m venv .venv
-pip install -r requirements.txt
+# Run these every time for CODESPACE
+python -m venv .venv # create python env.
+source .venv/bin/activate # activate python env
+pip install -r requirements.txt 
+python scripts/data_extract.py # Run for create duckdb
 
 print('Hello World')
 ```
+
