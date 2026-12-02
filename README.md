@@ -1,5 +1,5 @@
 # nw_dw_683020570-1
-# **Command Linens**
+# **Command Lines**
 
 - Create python env. with the name : .venv
 `python -m venv .venv`
