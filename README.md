@@ -14,4 +14,5 @@ print('Hello World')
 ```
 
 dbt debug ใช้ตรวจสอบ connection
+roll-up หาผลรวม
 
