@@ -22,5 +22,5 @@ source .venv/bin/activate
 streamlit run app.py
 ```
 
-แอปอ่านข้อมูลยอดขายจาก `northwind_dw.duckdb` โดยตรง หากยังไม่มีฐานข้อมูล ให้โหลดข้อมูลก่อนด้วย `python scripts/load_raw.py`
+แอปแสดงข้อความแนะนำตัว ชื่อ และรหัสตามที่กำหนดไว้ใน `app.py` ไม่ต้องใช้ฐานข้อมูล
 
