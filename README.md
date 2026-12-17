@@ -13,3 +13,6 @@ python scripts/data_extract.py # Run for create duckdb
 print('Hello World')
 ```
 
+dbt debug ใช้ตรวจสอบ connection
+roll-up หาผลรวม
+
