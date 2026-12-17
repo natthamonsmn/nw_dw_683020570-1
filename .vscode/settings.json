@@ -1,0 +1,12 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+  "terminal.integrated.profiles.windows": {
+    "PowerShell (project dbt)": {
+      "source": "PowerShell",
+      "env": {
+        "PATH": "${workspaceFolder}\\.venv\\Scripts;${env:PATH}"
+      }
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "PowerShell (project dbt)"
+}
